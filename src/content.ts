@@ -325,6 +325,13 @@ export const updates: {
   href?: string
 }[] = [
   {
+    date: "Nov 2026",
+    kicker: "Medium",
+    title: "I Built a Clinical Database, Then Taught T5 to Answer Questions About It",
+    body: "A build log from my SmaranAI internship: loading Synthea data into Postgres, the import bugs, and teaching T5 to turn clinical questions into SQL.",
+    href: "https://medium.com/@bhaveshkhaple2/i-built-a-clinical-database-then-taught-t5-to-answer-questions-about-it-2a2d4e776b18",
+  },
+  {
     date: "Now",
     kicker: "Building",
     title: "FinVault AI, final-year major project",
